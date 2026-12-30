@@ -197,6 +197,10 @@ npm test        # Jest
 subdirectory. See [`docs/deployment.md`](docs/deployment.md) for the GitHub Actions workflows that build it
 and publish it to GitHub Pages on every push to the default branch.
 
+## Contributing
+
+AI-assisted contributions are welcome, but they must be motivated by the need of a real human. Contributions from AI bots that scan issue trackers and make PRs just to increase their contribution count are not allowed. That is because it's easier for us maintainers to generate a PR with AI and review it, than it is to review an AI-generated PR by someone else.
+
 ## License
 
 This code is copyrighted by [Ruben Taelman](https://www.rubensworks.net/)
